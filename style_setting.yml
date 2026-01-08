@@ -1,0 +1,16 @@
+# AI生成必加的夏帕瑞丽风格前缀
+prompt_prefix: "surrealism, Schiaparelli style, high saturation color clash (gold/red/black/fluorescent green), dramatic exaggerated lines, retro haute couture texture, weird details (snake decoration/geometric patterns), cinematic 8k, no text"
+
+# 剪映统一调色参数（强化撞色+复古感）
+color_params:
+  亮度: +5
+  对比度: +20
+  饱和度: +15
+  色温: +10
+  色调: +8
+  暗角: +10
+
+# 滤镜选择（复古高定质感）
+filter:
+  名称: 复古胶片
+  强度: 25%
